@@ -1,0 +1,406 @@
+name: Marrakech Day Trips
+tagline: One-day escapes from Marrakech to the ocean, the Atlas, the waterfalls and the stone desert.
+origin: https://marrakechdesertexperiences.github.io
+base: /marrakech-day-trips
+theme: coast
+fonts: family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;700
+icon: #063f49 #ffc53d #e4f3f3
+date: 2026-12-27
+searchhint: ocean, waterfall, quad...
+indexnow: 7c1f4e9ab2d84356a0e3b9c85d17f260
+
+=====
+type: home
+slug: home
+title: Marrakech Day Trips: Six Escapes Compared by Time and Price
+desc: Compare the best day trips from Marrakech: Essaouira, Ouzoud, Aït Ben Haddou, Ourika, Agafay and Casablanca, with driving times and 2026 prices.
+kw: Marrakech day trips, day trips from Marrakech, excursions Marrakech, one day trip Marrakech
+h1: One free day in Marrakech? Go somewhere
+lead: The ocean, a 110-metre waterfall, a mud-brick citadel and a stone desert are all within a day's reach. Pick by driving time first, scenery second.
+img: ouzoud-waterfalls | Ouzoud waterfalls dropping between green cliffs | Day trips from Marrakech to Ouzoud waterfalls
+
+## Compare the six trips
+
+| Trip | Drive each way | Private price from | Good for |
+| Agafay desert | Under 1 hour | €45 | An afternoon, sunset, quads |
+| Ourika Valley | About 1.5 hours | €20 | Families, cool air, short walks |
+| Essaouira | About 2.5 to 3 hours | €30 | Sea breeze, seafood, slow streets |
+| Ouzoud | About 2.5 to 3 hours | €30 | Waterfalls, monkeys, a real walk |
+| Casablanca | About 2.5 to 3 hours | €75 | Architecture, Hassan II Mosque |
+| Aït Ben Haddou | About 4 hours | €30 | Mountain road, kasbahs, film sets |
+
+The lowest price applies to the largest groups. A couple pays more per person, so check the calculator on the {M:day-trips.php|private day trips page} for your exact number.
+
+!cards
+
+## Two quick recommendations
+
+For a first visit in spring or autumn, take {T:essaouira-day-trip-private|the day in Essaouira}. It is the biggest change of mood from the medina. In summer, when Marrakech passes 40 °C, the {T:ourika-valley-day-trip-private|Ourika Valley} is closer and cooler.
+
+Q: What is the best day trip from Marrakech?
+A: Essaouira for most people. Choose Ourika with small children, Agafay if you only have an afternoon, and Aït Ben Haddou if you enjoy the drive itself.
+
+Q: Can you visit the Sahara on a day trip?
+A: No. The sand dunes are at least six hours away. Agafay is a stone desert near the city and works well for a sunset.
+
+Q: Do these trips include hotel pick-up?
+A: The private trips linked here include pick-up in Marrakech.
+
+=====
+type: blog
+slug: guides
+title: Day Trip Guides from Marrakech | All Destinations
+desc: Six detailed day trip guides from Marrakech: what to see, how long the drive takes, when to leave, what lunch costs you in time and what to skip.
+kw: Marrakech excursions guides, day trip blog Marrakech, Essaouira guide, Ouzoud guide
+h1: Day trip guides
+lead: Each guide tells you when to leave, what to see first and what you can skip without regret.
+img: atlas-village | Village of stone houses on a slope in the Atlas mountains | Atlas mountain village near Marrakech
+
+!search
+
+!cards
+
+## Not sure yet?
+
+Think about your driver's seat time. Under three hours in the car: {T:agafay-sunset-camel-dinner-private|an Agafay sunset} or {T:ourika-valley-day-trip-private|Ourika}. Happy with six: any of the others. If you find yourself wanting more than a day, look at {M:desert-tours.php|the desert tours} that sleep one night or more on the road.
+
+Q: Which trip is best in winter?
+A: Essaouira and Agafay stay pleasant in winter sun. The Tichka road to Aït Ben Haddou can close for a few hours after snow.
+
+Q: Which trip suits children best?
+A: Ourika for its short drive, then Ouzoud for the monkeys and boats.
+
+=====
+type: about
+slug: about
+title: About Marrakech Day Trips and the Team Behind It
+desc: Marrakech Day Trips is published by Marrakech Desert Experiences, a local operator. Learn how the guides are written and how the links work.
+kw: about Marrakech Day Trips, local tour operator Marrakech, private driver Marrakech
+h1: Written by people who drive these roads
+lead: This guide is published by Marrakech Desert Experiences. We run the trips we describe, so read us as a host and not as a neutral critic.
+img: ouarzazate-kasbah | Hillside village of red earth houses under a dark sky | Earth village on the road to Ouarzazate
+
+## What we do
+
+{M:about.php|Marrakech Desert Experiences} is a small team based in Marrakech. We organise private day trips with a car and driver, and longer journeys to the Sahara. You can write to us in English, French or Arabic.
+
+## What you will find here
+
+- Driving times measured in normal traffic, without speeding.
+- Reasons to skip a place, as well as reasons to go.
+- Prices checked in December 2026 on the {M:day-trips.php|day trip list}.
+
+## Going further
+
+A day is short. If the road south tempts you, the {T:2-days-marrakech-zagora-private|2-day private trip to Zagora} is the next step up, with a night in a camp.
+
+Q: Do you earn money from the links?
+A: Yes, if you book. The links on this site lead to our own tours.
+
+Q: Can you organise a trip that is not listed?
+A: Often, yes. Private trips can be adapted, so send your idea and your dates.
+
+=====
+type: contact
+slug: contact
+title: Plan a Day Trip from Marrakech | Contact and WhatsApp
+desc: Ask about a day trip from Marrakech by WhatsApp, phone or email. Send your date, group size and hotel and get a clear plan and price in return.
+kw: book day trip Marrakech, private driver Marrakech contact, WhatsApp day trip Marrakech
+h1: Tell us about your free day
+lead: Your date, your group and the name of your hotel are enough to start. We will answer with a plan and one price.
+img: agafay-camels | Riders on camels crossing the stony Agafay plain | Camel riders in the Agafay desert
+
+!form
+
+The button opens WhatsApp with your message filled in. This site keeps no copy.
+
+- WhatsApp and phone: +212 601-666821
+- Email: contact@marrakechdesertexperiences.com
+
+## Popular requests
+
+Most messages ask for {T:essaouira-day-trip-private|Essaouira} or {T:ouzoud-waterfalls-day-trip-private|Ouzoud}. If you prefer an online form, use {M:contact.php|our booking page}.
+
+Q: How far in advance should I book?
+A: A few days is comfortable. For tomorrow, send a WhatsApp message and ask what is free.
+
+Q: Can I choose the departure time?
+A: Yes, on a private trip. Leaving at 8:00 gives you the best light and the emptiest roads.
+
+=====
+type: post
+slug: essaouira-day-trip
+tag: Atlantic coast
+title: Essaouira Day Trip from Marrakech: a Plan for the Day
+desc: How to spend a day in Essaouira from Marrakech: drive time, the port, the ramparts, where to eat fish, beach wind and when to head back.
+kw: Essaouira day trip from Marrakech, Marrakech to Essaouira, Essaouira medina, Essaouira port
+h1: A day in Essaouira, from the ramparts to the grilled fish
+lead: It is about 190 km from Marrakech to the Atlantic. You leave the heat behind, and by eleven you are looking at blue boats.
+img: essaouira | Blue fishing boats below the harbour wall of Essaouira with seagulls above | Essaouira harbour and blue fishing boats
+
+## The drive
+
+The road west is flat and fast. Allow two and a half to three hours with a coffee stop. You will pass argan trees, and sometimes goats standing in them near the roadside. Those goats are usually placed there for photos, and the owners expect payment. You can simply drive on.
+
+An argan cooperative makes a better stop. You can watch the nuts being cracked by hand and taste the oil without having to buy.
+
+## A walking order that works
+
+- **11:00, the port.** Boats come in and gulls fight over the scraps. Climb the Skala du Port for the classic view of the walls.
+- **12:00, the ramparts.** The Skala de la Ville has a row of old bronze cannons facing the sea.
+- **13:00, lunch.** Choose fish by weight at the grills near the port and agree on the price before it is cooked.
+- **14:30, the medina.** The old town is a UNESCO site laid out in the 18th century with straight streets, so it is hard to get lost. Look for thuya wood workshops.
+- **16:00, the beach.** Walk south along the bay, then drive home.
+
+## About the wind
+
+Essaouira is windy, above all from April to September. It is wonderful for kitesurfers and annoying for sunbathers. Bring a jacket even in July.
+
+## Bus or private car?
+
+The bus is cheap and reliable, but fixed times leave you around five hours in town. A {T:essaouira-day-trip-private|private Essaouira day trip} starts at €30 per person for larger groups and lets you stop on the way. Travelling as two? Compare the total first on the {M:day-trips.php|day trips page}.
+
+> If one day by the sea makes you want the opposite, the {T:agafay-sunset-camel-dinner-private|Agafay sunset dinner} fits into the next evening without a long drive.
+
+Q: Is one day in Essaouira enough?
+A: Yes, for the port, the ramparts, lunch and the medina. Stay a night if you want to surf or simply slow down.
+
+Q: Can you swim in Essaouira?
+A: Yes, though the water is cool all year and the wind blows sand. Swim inside the bay where lifeguards work in summer.
+
+Q: What time should I leave Marrakech?
+A: At 8:00. You reach the port while the boats are still unloading.
+
+=====
+type: post
+slug: ouzoud-waterfalls-day-trip
+tag: Waterfalls
+title: Ouzoud Waterfalls from Marrakech: Walk, Boats and Monkeys
+desc: Plan a day at the Ouzoud waterfalls from Marrakech: the walking path, the boats, wild macaques, the best season and what the trip costs.
+kw: Ouzoud waterfalls day trip, Marrakech to Ouzoud, Ouzoud falls, Barbary macaques Morocco
+h1: Ouzoud waterfalls: how to do the walk properly
+lead: The water falls about 110 metres in several steps. Most people see it from the top, take one photo and miss the good part.
+img: ouzoud-waterfalls | Two white cascades at Ouzoud with terraces on the cliff | Ouzoud waterfalls and cliff terraces
+
+## Getting there
+
+Ouzoud lies about 160 km north-east of Marrakech, in the hills near Azilal. The drive takes two and a half to three hours. The last part bends through olive and almond country and is worth staying awake for.
+
+## The path
+
+Start at the top, where the river slips over the edge, then follow the path down through the olive trees. The steps are uneven and can be wet, so wear shoes with grip. Going down takes about half an hour with photo stops; coming back up takes longer and makes you earn your lunch.
+
+At the bottom, small decorated boats carry visitors close to the spray for a few dirhams. On sunny days a rainbow often stands in the mist.
+
+## The monkeys
+
+Wild Barbary macaques live in the trees around the falls. They are an endangered species, and feeding them makes them sick and aggressive. Keep food in your bag, keep your distance and watch your sunglasses.
+
+## Do you need a guide?
+
+Not for the main path. Young men at the car park may tell you that you do. A guide is useful if you want to continue to the nearby village or the river gorge. Otherwise a polite no is enough.
+
+## When to go
+
+- **March to May:** the most water and green hills.
+- **June to August:** hot, busy with Moroccan families, lively.
+- **September to November:** quieter, with less water after a dry summer.
+- **Winter:** cool and calm. Paths can be slippery.
+
+## What it costs
+
+There is no entrance ticket for the falls themselves. The {T:ouzoud-waterfalls-day-trip-private|private Ouzoud day trip} starts at €30 per person for larger groups. For a shorter day with running water, the {T:ourika-valley-day-trip-private|Ourika Valley} is half the distance. For the full list, see {M:day-trips.php|all seven excursions}.
+
+Q: Can you swim at Ouzoud?
+A: People do bathe in the pools downstream. Avoid the pool under the main fall, where currents and falling stones are a danger.
+
+Q: Is the walk hard?
+A: Moderate. There are several hundred steps. People with knee problems can enjoy the view from the top terraces.
+
+Q: How long should I stay?
+A: Three to four hours, including lunch on one of the terraces.
+
+=====
+type: post
+slug: ait-ben-haddou-ouarzazate-day-trip
+tag: Kasbahs
+title: Aït Ben Haddou Day Trip from Marrakech: Is It Too Far?
+desc: Marrakech to Aït Ben Haddou and back is eight hours of driving. See what the day includes, who should do it and when to stay overnight instead.
+kw: Aït Ben Haddou day trip, Ouarzazate from Marrakech, Tizi n'Tichka, kasbah day trip Marrakech
+h1: Aït Ben Haddou in a day: worth it or too much?
+lead: It is a long day. It is also the most beautiful road in the region. Whether that is a good deal depends on how you feel about mountain bends.
+img: ait-ben-haddou-kasbah | Aït Ben Haddou on its hill at dusk under a purple sky | Aït Ben Haddou ksar at dusk
+
+## The honest numbers
+
+Aït Ben Haddou is about 180 km from Marrakech, but the road climbs to 2,260 metres and back down. Count close to four hours each way with stops. Leave at 7:30 and you are home around 19:00.
+
+## Why people still love it
+
+The road is half the visit. You climb from palm groves to bare rock, pass villages the same colour as the hillside and cross the Tizi n'Tichka pass. Then the ksar appears across a wide riverbed: a stack of earth houses and towers, listed by UNESCO in 1987 and used in films such as Gladiator.
+
+## What to do there
+
+- Cross the river by the footbridge or the stepping stones.
+- Climb through the lanes to the ruined granary at the top. It takes about twenty minutes.
+- Look inside a family house. A few open their doors for a small fee.
+- Have lunch on the new-village side, with the view in front of you.
+
+## Should you add Ouarzazate?
+
+Ouarzazate is thirty minutes further. The Taourirt Kasbah and the film studios are interesting, but they add an hour and a half to a full day. We suggest it for film fans. Others will enjoy a slower hour at the ksar.
+
+## Who should not do this trip
+
+Small children, anyone who gets carsick and anyone with a flight that evening. If you like the region but not the return drive, sleep on the way: the {T:2-days-marrakech-zagora-private|2-day Zagora trip} passes the same ksar and ends in a desert camp, and so does the {T:3-days-shared-marrakech-merzouga|3-day group trip to Merzouga}.
+
+If one day is all you have, the {T:ouarzazate-ait-ben-haddou-day-trip-private|private Aït Ben Haddou and Ouarzazate trip} starts at €30 per person for larger groups.
+
+Q: Is there an entrance fee at Aït Ben Haddou?
+A: Walking into the ksar is generally free. Some houses and doorways ask for a small payment, so carry coins.
+
+Q: Is the Tichka road safe?
+A: Yes, with a driver who knows it. It has been widened in recent years. After heavy snow it may close for some hours.
+
+Q: Can I visit the dunes on the same day?
+A: No. The nearest large dunes are many hours further south.
+
+=====
+type: post
+slug: ourika-valley-day-trip
+tag: Atlas mountains
+title: Ourika Valley Day Trip: Setti Fatma, Tea and Cool Air
+desc: Ourika is the easiest mountain day from Marrakech. What to see, how hard the Setti Fatma walk is, lunch by the river and common tourist traps.
+kw: Ourika Valley day trip, Setti Fatma waterfalls, Atlas mountains from Marrakech, Berber village visit
+h1: Ourika Valley: the easy mountain day
+lead: Ninety minutes from the medina, the air smells of water and walnut trees. Ourika is the simplest way to see the Atlas.
+img: atlas-village | Stone village above green trees on an Atlas mountainside | Ourika Valley village in the Atlas
+
+## What the valley is
+
+Ourika is a river valley at the foot of the High Atlas, south of Marrakech. The road follows the water past gardens, potteries and cafés with sofas placed almost in the river. It ends at Setti Fatma, about 65 km from the city.
+
+## The walk at Setti Fatma
+
+There are seven waterfalls, and most visitors walk to the first. The path is short, steep and rocky, with a few places where you use your hands. Allow about 45 minutes up. In trainers it is fine; in sandals it is not. A local guide is useful above the first fall and is included in the {T:ourika-valley-day-trip-private|private Ourika trip}.
+
+## A tea stop that is not a shop
+
+Many trips stop at a "Berber house". Some are real homes where a family serves bread, butter and mint tea. Others are sales rooms with a kettle. Ask your driver which one it is, and leave a tip if you enjoyed the welcome.
+
+## How to avoid the crowds
+
+- Go on a weekday. On summer Sundays half of Marrakech is here.
+- Leave at 8:30 and do the walk before lunch.
+- Eat at a café away from the main bridge and check the menu price first.
+
+Monday brings a large weekly souk to Tnine Ourika, lower in the valley. It is a farmers' market and a good reason to start early.
+
+## Safety by the river
+
+Storms in the mountains can raise the river quickly, mostly in late summer. If your driver suggests leaving, leave.
+
+## How it compares
+
+Ourika is the cheapest trip on {M:day-trips.php|the list of excursions}, from €20 per person for larger groups. It has less drama than {T:ouzoud-waterfalls-day-trip-private|the falls at Ouzoud} and half the driving.
+
+Q: Can children do the Setti Fatma walk?
+A: From about seven years old, with an adult close by. Younger children will be happier playing near the river cafés.
+
+Q: Is there snow in Ourika?
+A: The valley floor rarely keeps snow. The peaks around it are often white from December to March.
+
+Q: Is half a day enough?
+A: Yes, if you skip the waterfall walk. With the walk and lunch, plan six to seven hours.
+
+=====
+type: post
+slug: agafay-desert-sunset-or-quad
+tag: Stone desert
+title: Agafay Desert from Marrakech: Sunset Dinner or Quad Bike?
+desc: Agafay is the stone desert near Marrakech. What it looks like, how to choose between camels, dinner and quads, and what people get wrong about it.
+kw: Agafay desert, Agafay sunset dinner, quad biking Agafay, desert near Marrakech
+h1: Agafay: sunset dinner or quad bike?
+lead: Agafay has no sand dunes. Once you know that, it is an excellent way to spend an afternoon.
+img: quad-biking | Rider with a helmet driving a blue quad bike across a dusty plain | Quad biking in the Agafay desert
+
+## What it really looks like
+
+Agafay is a plateau of pale, rounded hills thirty to forty kilometres south-west of Marrakech. The ground is stone and dry earth. In winter and spring some slopes turn green, and the snowy Atlas stands behind them. The silence arrives as soon as the engine stops.
+
+## Option 1: camels and dinner
+
+You arrive late in the afternoon, ride for a short while as the light goes gold, then eat at a camp with music and a fire. The {T:agafay-sunset-camel-dinner-private|camel ride and dinner under the stars} starts at €60 per person. Choose this for couples, parents and anyone tired of noise.
+
+## Option 2: the quad
+
+Two hours of tracks, dust and small climbs with a guide, a helmet and transfers from the city. The {T:agafay-quad-2h-private|2-hour quad trip} starts at €45 per person. Wear closed shoes and clothes that you do not mind washing twice.
+
+## Which one?
+
+| | Camel and dinner | Quad bike |
+| Time | Late afternoon to about 22:00 | Around half a day with transfers |
+| Mood | Quiet, romantic | Fast, dusty |
+| Best season | March to June, September to November | Any cool day |
+| Avoid if | You dislike late dinners | You are pregnant or have back pain |
+
+## What Agafay does not replace
+
+Do not book Agafay as "the Sahara". Travellers who dream of tall dunes and then see stones feel cheated, and it is nobody's fault but the brochure's. If you can free up two days, a {T:2-days-shared-marrakech-zagora|shared trip to Zagora} costs about the same as a good dinner camp.
+
+## Night temperature
+
+Even in May the wind turns cool after dark. Take a jacket. In December and January take a proper coat and sit near the fire.
+
+Q: How far is Agafay from Marrakech?
+A: Between 30 and 40 km, or 45 minutes to an hour by car depending on the camp.
+
+Q: Do I need a driving licence for the quad?
+A: Rules differ between operators. Ask when you book, and bring your licence if you have one.
+
+Q: Can I sleep in Agafay?
+A: Yes. Several camps offer tents with proper beds, some with a pool.
+
+=====
+type: post
+slug: casablanca-day-trip
+tag: City
+title: Casablanca Day Trip from Marrakech: Mosque, Art Deco, Sea
+desc: How to see Casablanca in a day from Marrakech: Hassan II Mosque visiting rules, Art Deco streets, the Habous quarter, train or private car.
+kw: Casablanca day trip from Marrakech, Hassan II Mosque visit, Habous quarter, Art Deco Casablanca
+h1: Casablanca in a day: start with the mosque
+lead: Casablanca is a working city and not a postcard. One building, though, is worth the whole journey.
+img: hassan-ii-mosque | Tall minaret of the Hassan II Mosque under a blue sky | Hassan II Mosque minaret in Casablanca
+
+## Hassan II Mosque
+
+The minaret rises about 210 metres beside the Atlantic, and part of the prayer hall stands over the water. It is one of the few mosques in Morocco that non-Muslims can enter, on guided visits at fixed hours. Times change on Fridays and during Ramadan, so check them the day before.
+
+Cover shoulders and knees. You carry your shoes in a bag during the visit, so wear socks in winter.
+
+## The rest of the day
+
+- **Art Deco centre.** Around Place Mohammed V and the central market, look up. The best details are above the shop signs.
+- **Habous.** A quarter built in the 1920s and 30s in traditional style, with arcades, bookshops, olive stalls and a well-known bakery.
+- **The Corniche.** Cafés and beach clubs along the ocean, good for an hour before the drive.
+
+And Rick's Café? It opened in 2004, inspired by the film, which was shot in Hollywood. Go for dinner if you like the idea, but not for history.
+
+## Train or car
+
+The city is about 240 km from Marrakech. Trains take a little under three hours and run through the day. They are a good choice for one or two people who like to explore alone.
+
+A {T:casablanca-day-trip-private|private Casablanca day trip} starts at €75 per person for larger groups, and includes an official guide and the mosque ticket. It makes sense for groups and families, because the sights are far apart.
+
+## Combine it better
+
+If you fly into Casablanca, visit the city on arrival day and skip the return trip. You can even start a desert journey there: the {T:4-days-casablanca-to-marrakech|4-day route from Casablanca to Marrakech} crosses the Sahara on the way. If you prefer sea air to a big city, {T:essaouira-day-trip-private|Essaouira} is the better day.
+
+Q: Is Casablanca worth a day trip?
+A: For the mosque and the architecture, yes. If you want old streets and markets, stay in Marrakech or go to Essaouira.
+
+Q: Can I visit the mosque without a guide?
+A: The interior is normally visited with an official tour. The esplanade outside is open to everyone.
+
+Q: What should women wear to visit?
+A: Clothes that cover shoulders and knees. A headscarf is not usually required for visitors, though it is wise to carry one.
